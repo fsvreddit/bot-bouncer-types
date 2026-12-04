@@ -14,4 +14,5 @@ export interface EvaluatorRegex {
     regex: string;
     flags?: string;
     foundIn: EvaluatorRegexFoundIn;
+    maxLength?: number;
 }

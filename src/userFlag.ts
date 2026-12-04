@@ -3,4 +3,5 @@ export enum UserFlag {
     Scammed = "scammed",
     Locked = "locked",
     FutureNSFW = "futurensfw",
+    NoGrant = "nogrant",
 }
